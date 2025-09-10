@@ -1,0 +1,98 @@
+*
+{
+    margin: 0px;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: "shabnam";
+    src: url(../font/Shabnam.ttf);
+}
+@font-face {
+    font-family: "shabnam2";
+    src: url(../font/Shabnam-FD-WOL.ttf);
+}
+body
+{
+    font-family: "shabnam";
+    background-color: rgb(255, 255, 255);
+}
+.div1
+{
+    width: 300px;
+    height: 360px;
+    border-radius: 5px;
+    background-color: white;
+    margin: 25px auto 35px;
+    box-shadow: 5px 5px 5px 5px rgb(125, 125, 125);
+
+}
+.img1
+{
+    position: relative;
+    border-radius: 5px;
+    width: 300px;
+}
+.p3
+{
+    font-family: "shabnam2";
+    text-align: center;
+    border-radius: 5px;
+    width: 100px;
+    height: 20px;
+    background-color: white;
+    position: absolute;
+    right:624px;
+    top: 210px;
+}
+.p4
+{
+    margin-right: 5px;
+    margin-top: 10px;
+    font-weight: 100;
+}
+.p1
+{
+    font-size: 13px;
+    margin-right: 5px;
+    font-family: "shabnam2";
+    color: #616161;
+}
+.div_child3
+{
+    display: flex;
+    gap: 20px;
+}
+.p5{
+    font-family: "shabnam2";
+    color: brown;
+    margin-right: 1px;
+    margin-top: 40px;
+    margin-left: 5px;
+    font-size: 14px;
+    font-weight: bolder;
+}
+.img2
+{
+    width: 30px;
+    margin-top: 40px;
+    margin-right: 10px;
+}
+.p2
+{
+     text-decoration: line-through;
+     color: #888787;
+     font-family: "shabnam2";
+     margin-top: 40px;
+     margin-right: 100px;
+     font-size: small;
+}
+.div2
+{
+    width: 250px;
+    margin-right: 18px;
+    margin-top: -58px;
+}
+.div2_p
+{
+    color: #9b9a9a;
+}
