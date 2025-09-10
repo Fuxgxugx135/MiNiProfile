@@ -220,4 +220,28 @@
       font-size: 0.95rem;
     }
   }
-  
+ /* --- Language Toggle Button --- */
+#lang-toggle {
+  background: #4CA771;
+  color: #EAF9E7;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+}
+
+#lang-toggle:hover {
+  background: #EAF9E7;
+  color: #013237;
+  transform: scale(1.05);
+}
+
+#lang-toggle:active {
+  transform: scale(0.95);
+}

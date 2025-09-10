@@ -11,34 +11,36 @@
   <header>
     <h2>Roghayeh</h2>
     <nav>
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+      <a href="#home" id="nav-home">Home</a>
+      <a href="#about" id="nav-about">About</a>
+      <a href="#projects" id="nav-projects">Projects</a>
+      <a href="#contact" id="nav-contact">Contact</a>
     </nav>
+    <button id="lang-toggle">🇮🇷 IR / 🇺🇸 US</button>
+
   </header>
 
   <!-- Hero -->
   <section class="hero" id="home">
-    <h1>Hi, I’m Roghayeh 👋</h1>
-    <p>Math & Engineering student | Web Developer</p>
-    <a href="#projects" class="btn">See My Work</a>
+    <h1 id="hero-title">Hi, I’m Roghayeh 👋</h1>
+    <p id="hero-subtitle">Math & Engineering student | Web Developer</p>
+    <a href="#projects" class="btn" id="btn-projects">See My Work</a>
   </section>
 
   <!-- About -->
   <section class="about" id="about">
     <img src="./img/b59f566a7f7d39427d0d72e38b4a3fe4.jpg" alt="Profile Picture" />
     <div class="about-text">
-      <h2>About Me</h2>
-      <p>
+      <h2 id="about-title">About Me</h2>
+      <p id="about-p1">
         I am a passionate math and engineering student with a strong interest in web development. 
         Over the past years, I have honed my skills in HTML, CSS, and JavaScript, building clean and responsive websites.
       </p>
-      <p>
+      <p id="about-p2">
         I enjoy creating projects that are not only visually appealing but also functional and user-friendly. 
         My goal is to combine analytical thinking from my engineering background with creative web design.
       </p>
-      <p>
+      <p id="about-p3">
         In addition to web development, I am constantly learning new technologies, exploring problem-solving challenges, 
         and improving my coding skills to deliver professional-quality projects.
       </p>
@@ -47,30 +49,30 @@
 
   <!-- Projects -->
   <section class="projects" id="projects">
-    <h2>Projects</h2>
+    <h2 id="projects-title">Projects</h2>
     <div class="project-list">
       <div class="card">
         <h3>Goldtag</h3>
-        <p>My Goldtag project.</p>
-        <a href="./project/Goldtag/goldtag.html" target="_blank">View Project</a>
+        <p id="goldtag-text">My Goldtag project.</p>
+        <a href="./project/Goldtag/goldtag.html" target="_blank" id="goldtag-link">View Project</a>
       </div>
       <div class="card">
         <h3>Baseus</h3>
-        <p>My Baseus project.</p>
-        <a href="./project/Baseus/Baseus.html" target="_blank">View Project</a>
+        <p id="baseus-text">My Baseus project.</p>
+        <a href="./project/Baseus/Baseus.html" target="_blank" id="baseus-link">View Project</a>
       </div>
       <div class="card">
         <h3>SeventyThirty</h3>
-        <p>My SeventyThirty project.</p>
-        <a href="./project/SeventyThirty/seventythirty.html" target="_blank">View Project</a>
+        <p id="st-text">My SeventyThirty project.</p>
+        <a href="./project/SeventyThirty/seventythirty.html" target="_blank" id="st-link">View Project</a>
       </div>
     </div>
   </section>
 
   <!-- Contact -->
   <section class="contact" id="contact">
-    <h2>Contact Me</h2>
-    <p>You can reach me via my social profiles:</p>
+    <h2 id="contact-title">Contact Me</h2>
+    <p id="contact-text">You can reach me via my social profiles:</p>
     <div class="socials">
       <a href="https://github.com/Fuxgxugx135" target="_blank">🐱 GitHub</a>
       <a href="https://www.instagram.com/r0gh._.ayeh?igsh=MWczOGc2M25qYXJ3bQ==" target="_blank">📷 Instagram</a>
@@ -78,8 +80,98 @@
   </section>
 
   <!-- Footer -->
-  <footer>
+  <footer id="footer-text">
     © 2025 Roghayeh – All rights reserved
   </footer>
+
+  <!-- Script: Language Toggle -->
+  <script>
+    const langBtn = document.getElementById("lang-toggle");
+
+    const texts = {
+      en: {
+        navHome: "Home",
+        navAbout: "About",
+        navProjects: "Projects",
+        navContact: "Contact",
+        heroTitle: "Hi, I’m Roghayeh 👋",
+        heroSubtitle: "Math & Engineering student | Web Developer",
+        btnProjects: "See My Work",
+        aboutTitle: "About Me",
+        aboutP1: "I am a passionate math and engineering student with a strong interest in web development. Over the past years, I have honed my skills in HTML, CSS, and JavaScript, building clean and responsive websites.",
+        aboutP2: "I enjoy creating projects that are not only visually appealing but also functional and user-friendly. My goal is to combine analytical thinking from my engineering background with creative web design.",
+        aboutP3: "In addition to web development, I am constantly learning new technologies, exploring problem-solving challenges, and improving my coding skills to deliver professional-quality projects.",
+        projectsTitle: "Projects",
+        goldtagText: "My Goldtag project.",
+        goldtagLink: "View Project",
+        baseusText: "My Baseus project.",
+        baseusLink: "View Project",
+        stText: "My SeventyThirty project.",
+        stLink: "View Project",
+        contactTitle: "Contact Me",
+        contactText: "You can reach me via my social profiles:",
+        footerText: "© 2025 Roghayeh – All rights reserved",
+        btnLang: "IR"
+      },
+      fa: {
+        navHome: "خانه",
+        navAbout: "درباره من",
+        navProjects: "پروژه‌ها",
+        navContact: "تماس",
+        heroTitle: "سلام، من رقیه هستم 👋",
+        heroSubtitle: "دانشجوی ریاضی و مهندسی | توسعه‌دهنده وب",
+        btnProjects: "مشاهده کارهایم",
+        aboutTitle: "درباره من",
+        aboutP1: "من یک دانشجوی پرشور در رشته ریاضی و مهندسی هستم که علاقه زیادی به توسعه وب دارم. طی سال‌های گذشته مهارت‌های خودم را در HTML، CSS و JavaScript تقویت کرده‌ام.",
+        aboutP2: "از ساخت پروژه‌هایی لذت می‌برم که هم زیبا و چشم‌نواز باشند و هم کاربردی و کاربرپسند. هدف من ترکیب تفکر تحلیلی از مهندسی با طراحی خلاقانه وب است.",
+        aboutP3: "علاوه بر توسعه وب، همواره در حال یادگیری تکنولوژی‌های جدید، حل چالش‌ها و ارتقای مهارت‌های برنامه‌نویسی برای ارائه پروژه‌های حرفه‌ای هستم.",
+        projectsTitle: "پروژه‌ها",
+        goldtagText: "پروژه Goldtag من.",
+        goldtagLink: "مشاهده پروژه",
+        baseusText: "پروژه Baseus من.",
+        baseusLink: "مشاهده پروژه",
+        stText: "پروژه SeventyThirty من.",
+        stLink: "مشاهده پروژه",
+        contactTitle: "ارتباط با من",
+        contactText: "می‌توانید از طریق شبکه‌های اجتماعی با من در ارتباط باشید:",
+        footerText: "© ۲۰۲۵ روغایه – همه حقوق محفوظ است",
+        btnLang: "US"
+      }
+    };
+
+    let currentLang = "en";
+
+    langBtn.addEventListener("click", () => {
+      currentLang = currentLang === "en" ? "fa" : "en";
+      const t = texts[currentLang];
+
+      document.getElementById("nav-home").textContent = t.navHome;
+      document.getElementById("nav-about").textContent = t.navAbout;
+      document.getElementById("nav-projects").textContent = t.navProjects;
+      document.getElementById("nav-contact").textContent = t.navContact;
+      document.getElementById("hero-title").textContent = t.heroTitle;
+      document.getElementById("hero-subtitle").textContent = t.heroSubtitle;
+      document.getElementById("btn-projects").textContent = t.btnProjects;
+      document.getElementById("about-title").textContent = t.aboutTitle;
+      document.getElementById("about-p1").textContent = t.aboutP1;
+      document.getElementById("about-p2").textContent = t.aboutP2;
+      document.getElementById("about-p3").textContent = t.aboutP3;
+      document.getElementById("projects-title").textContent = t.projectsTitle;
+      document.getElementById("goldtag-text").textContent = t.goldtagText;
+      document.getElementById("goldtag-link").textContent = t.goldtagLink;
+      document.getElementById("baseus-text").textContent = t.baseusText;
+      document.getElementById("baseus-link").textContent = t.baseusLink;
+      document.getElementById("st-text").textContent = t.stText;
+      document.getElementById("st-link").textContent = t.stLink;
+      document.getElementById("contact-title").textContent = t.contactTitle;
+      document.getElementById("contact-text").textContent = t.contactText;
+      document.getElementById("footer-text").textContent = t.footerText;
+      langBtn.textContent = t.btnLang;
+
+      // تغییر جهت متن (راست‌چین برای فارسی)
+      document.body.dir = currentLang === "fa" ? "rtl" : "ltr";
+    });
+  </script>
+
 </body>
 </html>
